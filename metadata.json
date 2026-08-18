@@ -1,0 +1,8 @@
+{
+  "name": "Immunity-by-omar-albasha",
+  "description": "Imported from GitHub: albashaalbasha4454-sudo/Adaptive-Immunity-by-omar-albasha",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
